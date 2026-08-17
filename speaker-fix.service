@@ -1,0 +1,12 @@
+[Unit]
+Description=Force internal speaker output on Conexant SN6140 (Huawei MateBook 16s)
+After=sound.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/speaker-fix.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
