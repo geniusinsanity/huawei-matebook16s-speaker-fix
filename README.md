@@ -67,7 +67,7 @@ auto-switching back.
 ### Install
 
 ```bash
-git clone <[https://github.com/geniusinsanity/huawei-matebook16s-speaker-fix.git]>
+git clone https://github.com/geniusinsanity/huawei-matebook16s-speaker-fix.git
 cd huawei-matebook16s-speaker-fix
 sudo bash install.sh
 ```
